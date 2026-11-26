@@ -266,6 +266,19 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
 <p>Knowledge tracing (a heuristic first, then Bayesian Knowledge Tracing) updates skill-level mastery after every answer. A retrieval-augmented generation pipeline drafts curriculum-aligned exercises, which are checked with SymPy and approved by a teacher before students see them. Research extensions: Deep Knowledge Tracing, and next-exercise selection framed as a constrained sequential decision problem that keeps the risk of an eliminating zero low.</p>
 <p>Status: specification and curriculum model written; not deployed.</p></div></details>
       </article>
+      <article class="card">
+        <h3>TouristGuide Africa</h3>
+        <div class="meta">Personal project · since Mar 2026 · in development</div>
+        <p class="small">Travel assistant for Rwanda, Ghana, Nigeria, Benin and Cameroon that answers in 12 languages, including Kinyarwanda, Fon, Yoruba and Nigerian Pidgin. A tool-calling LLM agent grounds each answer in live weather, exchange rates and official travel advice. Not deployed.</p>
+        <details class="more"><summary><span class="o">Read more</span><span class="c">Show less</span></summary><div class="body"><ul>
+<li><b>Agent.</b> Claude plans trips by calling tools for destinations, weather, currency, itineraries and emergency numbers. It never states a price, rate or forecast that a tool did not return.</li>
+<li><b>Languages.</b> English, French, Swahili and Nigerian Pidgin are handled by the model directly. Kinyarwanda, Twi, Ewe, Hausa, Yoruba, Igbo, Fon and Fulfulde go through NLLB-200, compressed to 600 MB so it runs on a CPU. Ga, Dagbani, Bariba, Dendi, Ewondo, Duala and Bamileke have no usable translation model yet.</li>
+<li><b>Safety.</b> The UK Foreign Office's travel advice is part of the data: the agent will not plan a trip to an area under an "all travel" or "all but essential travel" warning, such as Pendjari National Park or Buea.</li>
+<li><b>A translation failure caught in testing.</b> NLLB turned the Kinyarwanda for "I have 50,000 francs" into "I have $50,000". The agent now sees the original message next to the translation, and any translated line whose numbers change is kept in English.</li>
+<li><b>Channels and listings.</b> Web chat, WhatsApp, and SMS/USSD for basic phones. Local businesses can subscribe to a listing, which is labelled as paid and reviewed before publication.</li>
+</ul>
+<p class="muted">Status: 57 automated tests; not deployed; translations not yet checked by native speakers.</p></div></details>
+      </article>
     </div>
   </div>
 </section>
