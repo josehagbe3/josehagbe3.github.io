@@ -249,12 +249,13 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
       </article>
       <article class="card">
         <h3>Aguda digital history platform</h3>
-        <div class="meta">With Prof. Leonard Wantchekon and Dr Guilherme Lambais · since Sep 2026</div>
-        <p class="small">Audited six archival datasets on Africans returning from Bahia to West Africa, reproduced the record linkage, and documented 58 data and code issues with fixes.</p>
+        <div class="meta">With the ASE data team and Dr G. Lambais (University of Porto) · supervised by Prof. L. Wantchekon (ASE / Princeton) · since Sep 2026</div>
+        <p class="small">Audited six archival datasets on Africans returning from Bahia to West Africa, rebuilt the team's data pipeline in Python, and built a prototype explorer of the Ouidah baptism network.</p>
         <details class="more"><summary><span class="o">Read more</span><span class="c">Show less</span></summary><div class="body"><ul>
 <li>The datasets include 3,399 passport records, 762 baptisms from Ouidah and a baptism network of 1,254 names.</li>
-<li>I wrote a Python checker that recounts all 426 figures in the project documents from the source files.</li>
-<li>I reproduced the team's record linkage with the same result: 100 name pairs, 139 returnees. Each of the 58 issues is documented with its location and a proposed fix.</li>
+<li>I wrote a Python checker that recounts all 426 figures in the project documents from the source files, and documented 58 data and code issues with their location and a proposed fix.</li>
+<li>I rebuilt the team's R pipeline independently in Python: cleaning, record linkage between baptisms, passports and the 1835 lists, surname-based families and network centralities. It reproduces 17 of the 18 output files cell by cell; the last differs only by data version.</li>
+<li>I built a prototype web explorer of the 1866–1884 baptism network (274 families). For each person it shows the baptisms with their book page and record and, for returnees, the matched passport and how the match was made. It flags doubtful matches, such as a passport dated after the person was already in Ouidah.</li>
 </ul></div></details>
       </article>
       <article class="card">
@@ -268,9 +269,10 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
       </article>
       <article class="card">
         <h3>TouristGuide Africa</h3>
-        <div class="meta">Personal project · since Mar 2026 · in development</div>
+        <div class="meta">With F. Hassan, S. Niyizurugero, O. Dankyi and F. Uthman · supervised by Dr H. Hamadou (Université de Lille) · since Mar 2026 · in development</div>
         <p class="small">Travel assistant for Rwanda, Ghana, Nigeria, Benin and Cameroon that answers in 12 languages, including Kinyarwanda, Fon, Yoruba and Nigerian Pidgin. A tool-calling LLM agent grounds each answer in live weather, exchange rates and official travel advice. Not deployed.</p>
         <details class="more"><summary><span class="o">Read more</span><span class="c">Show less</span></summary><div class="body"><ul>
+<li><b>Team.</b> One member from each country covered: F. Hassan (Cameroon, AIMS Cameroon), S. Niyizurugero (Rwanda, AIMS Rwanda), O. Dankyi (Ghana, AIMS South Africa), F. Uthman (Nigeria) and me (Benin). Supervised by Dr H. Hamadou (Université de Lille).</li>
 <li><b>Agent.</b> Claude plans trips by calling tools for destinations, weather, currency, itineraries and emergency numbers. It never states a price, rate or forecast that a tool did not return.</li>
 <li><b>Languages.</b> English, French, Swahili and Nigerian Pidgin are handled by the model directly. Kinyarwanda, Twi, Ewe, Hausa, Yoruba, Igbo, Fon and Fulfulde go through NLLB-200, compressed to 600 MB so it runs on a CPU. Ga, Dagbani, Bariba, Dendi, Ewondo, Duala and Bamileke have no usable translation model yet.</li>
 <li><b>Safety.</b> The UK Foreign Office's travel advice is part of the data: the agent will not plan a trip to an area under an "all travel" or "all but essential travel" warning, such as Pendjari National Park or Buea.</li>
